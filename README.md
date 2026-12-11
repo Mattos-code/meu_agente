@@ -110,7 +110,7 @@ Conexão na DIO: Você pode conferir as formações de IA em Nuvem e Cibersegura
 ### Estudar
 
 <img width="977" height="661" alt="image" src="https://github.com/user-attachments/assets/fff67d38-cf4b-40c2-a449-75c34036d2c8" />
-_Cole o print da explicação._
+
 
 ### Praticar
 
