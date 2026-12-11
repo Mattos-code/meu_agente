@@ -114,7 +114,7 @@ Conexão na DIO: Você pode conferir as formações de IA em Nuvem e Cibersegura
 
 ### Praticar
 
-* Pergunta
+# Pergunta
 Estou travado em  o conceito de chatBot e agente de AI.
 Fale de forma clara  e resumida a principal diferença entre eles
 
